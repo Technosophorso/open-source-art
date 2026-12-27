@@ -1,10 +1,12 @@
 # Open Source Art
 
-Drawings, poems and music by Felix, free for anyone to use for anything.
+Drawings, poems and music i do, free for anyone to use for anything.
 
 Copy them, print them, change them, sell them, build something new out of them. You don't need to ask, and
-you don't need to credit me. Everything here is released under [CC0 1.0](LICENSE), which puts it in the
-public domain as far as the law allows.
+you don't need to credit me.
+
+[X] Fuck Copyright
+[X] Open source Art
 
 <!-- art:start -->
 ## Drawings
