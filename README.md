@@ -9,6 +9,8 @@ you don't need to credit me.
 
 [X] Open source Art
 
+More about me at: https://felix.land
+
 <!-- art:start -->
 ## Drawings
 
