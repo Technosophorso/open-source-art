@@ -6,6 +6,7 @@ Copy them, print them, change them, sell them, build something new out of them. 
 you don't need to credit me.
 
 [X] Fuck Copyright
+
 [X] Open source Art
 
 <!-- art:start -->
