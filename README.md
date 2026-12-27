@@ -11,6 +11,18 @@ you don't need to credit me.
 
 More about me at: https://felix.land
 
+---
+
+I don't have ideas, ideas have me. My picture, poem or piece of music is not mine; as a creator, my role is only to lead it into this world, to show it, not to own it.
+
+The work always belongs to itself. The experience of bringing it into the world is the only thing in all of this that belongs to me alone, that only I have lived: an intimate experience with a work that came to me, stayed for a while, danced with me, spoke to me and asked questions, grew and became.
+
+As a creator, I feel less attached to the finished piece than to the process in which it came to be. Once a work is complete, once it has found its way into this world and become form, note, colour, word, it is up to the work to go its own ways. My task as a creator is fulfilled, just as parents help a child grow up and one day have to let it go, let it walk its own paths, even if those paths are not the ones they had imagined.
+
+And this is also how I see the place I want to take in the fellowship of creators today, at a time when I see many artists locking their work away behind copyrights and fears, keeping it like a bird in a cage. My art should be free and fly wherever it pleases. So, all of this stuff is officially licensed to be given away :) ...
+
+---
+
 <!-- art:start -->
 ## Drawings
 
